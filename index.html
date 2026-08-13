@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maître Yassine El Mansouri — Avocat</title>
+  <meta name="description" content="Cabinet de Maître Yassine El Mansouri, avocat. Conseil et défense de vos droits avec exigence, écoute et rigueur." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div class="progress" id="progress"><span></span></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#accueil" class="nav__brand">
+        <span class="nav__name">Maître Y. El Mansouri<span class="nav__dot">.</span></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#accueil" class="nav__link is-active">Accueil</a></li>
+        <li><a href="#apropos" class="nav__link">Le Cabinet</a></li>
+        <li><a href="#expertises" class="nav__link">Expertises</a></li>
+        <li><a href="#methode" class="nav__link">Méthode</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+        <li><a href="#contact" class="btn btn--gold nav__cta">Prendre rendez-vous</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO (centered) ===== -->
+    <section class="hero" id="accueil">
+      <div class="hero__bg" data-hero-parallax></div>
+
+      <div class="hero__inner container">
+        <p class="hero__eyebrow" data-hero-reveal>Cabinet d'Avocat — Barreau de Paris</p>
+        <h1 class="hero__title">
+          <span class="hero__line"><span class="hero__word" data-hero-word>La</span> <span class="hero__word" data-hero-word>défense</span></span>
+          <span class="hero__line"><span class="hero__word" data-hero-word>de</span> <span class="hero__word" data-hero-word>vos</span> <span class="hero__word hero__word--gold" data-hero-word>droits</span></span>
+          <span class="hero__line"><span class="hero__word" data-hero-word>avec</span> <span class="hero__word" data-hero-word>exigence.</span></span>
+        </h1>
+        <p class="hero__intro" data-hero-reveal>Conseil stratégique et défense déterminée de vos droits, à Paris et partout en France.</p>
+        <div class="hero__actions" data-hero-reveal>
+          <a href="#contact" class="btn btn--gold">Prendre rendez-vous</a>
+          <a href="#expertises" class="btn btn--ghost">Découvrir le cabinet</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Défiler</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" id="marquee">
+      <div class="marquee__track">
+        <span>Droit pénal</span><i>•</i>
+        <span>Droit de la famille</span><i>•</i>
+        <span>Droit des affaires</span><i>•</i>
+        <span>Droit immobilier</span><i>•</i>
+        <span>Droit du travail</span><i>•</i>
+        <span>Responsabilité</span><i>•</i>
+        <span>Droit pénal</span><i>•</i>
+        <span>Droit de la famille</span><i>•</i>
+        <span>Droit des affaires</span><i>•</i>
+        <span>Droit immobilier</span><i>•</i>
+        <span>Droit du travail</span><i>•</i>
+        <span>Responsabilité</span><i>•</i>
+      </div>
+    </div>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats section">
+      <div class="container stats__grid">
+        <div class="stats__item">
+          <span class="stats__num" data-count="15" data-suffix="">0</span>
+          <span class="stats__label">années d'exercice</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__num" data-count="500" data-suffix="+">0</span>
+          <span class="stats__label">dossiers défendus</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__num" data-count="98" data-suffix="%">0</span>
+          <span class="stats__label">de clients satisfaits</span>
+        </div>
+        <div class="stats__item">
+          <span class="stats__num" data-count="24" data-suffix="h">0</span>
+          <span class="stats__label">délai de réponse</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section" id="apropos">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__media" data-reveal>
+            <div class="about__img">
+              <img src="images/photo avocat.png" alt="Maître Yassine El Mansouri au travail" />
+            </div>
+            <div class="about__badge" data-spin>
+              <svg viewBox="0 0 100 100">
+                <defs><path id="badgePath" d="M 50,50 m -40,0 a 40,40 0 1,1 80,0 a 40,40 0 1,1 -80,0" /></defs>
+                <text><textPath href="#badgePath">CONSEIL · DÉFENSE · ÉCOUTE · RIGUEUR ·</textPath></text>
+                <circle class="about__badge-dot" cx="50" cy="50" r="2.2"></circle>
+              </svg>
+            </div>
+          </div>
+
+          <div class="about__content">
+            <p class="eyebrow" data-reveal>À propos du cabinet</p>
+            <h2 class="title" data-reveal>Un engagement total<br /><em>au service</em> de vos droits</h2>
+            <p class="about__lead" data-mask>Diplômé des universités de droit et inscrit au barreau, Maître Yassine El Mansouri consacre sa carrière à une mission d'exigence : défendre, conseiller et accompagner chaque client avec une écoute sincère et un sens aigu du détail.</p>
+            <ul class="about__values" data-reveal>
+              <li><span class="dot"></span>Écoute &amp; proximité</li>
+              <li><span class="dot"></span>Rigueur juridique</li>
+              <li><span class="dot"></span>Transparence</li>
+              <li><span class="dot"></span>Détermination</li>
+            </ul>
+            <a href="#contact" class="btn btn--ghost" data-reveal>Discutons de votre dossier</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERTISES (rotating cards carousel) ===== -->
+    <section class="expertise section" id="expertises">
+      <div class="container expertise__grid">
+        <div class="expertise__head">
+          <p class="eyebrow" data-reveal>Domaines d'expertise</p>
+          <h2 class="title" data-reveal>Une expertise<br /><em>complète</em></h2>
+          <p class="expertise__sub" data-reveal>Six domaines au service de votre défense et de la protection de vos droits.</p>
+          <ul class="expertise__list">
+            <li data-reveal><i class="material-symbols-outlined">verified</i>Avocat au Barreau de Paris</li>
+            <li data-reveal><i class="material-symbols-outlined">schedule</i>Réponse sous 24 heures</li>
+            <li data-reveal><i class="material-symbols-outlined">lock</i>Confidentialité garantie</li>
+          </ul>
+        </div>
+
+        <div class="carousel__stage" data-carousel-stage>
+          <div class="carousel__ring" data-carousel-ring></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS / METHOD (timeline drawn on scroll) ===== -->
+    <section class="process section" id="methode">
+      <div class="container">
+        <div class="process__head">
+          <p class="eyebrow" data-reveal>Notre méthode</p>
+          <h2 class="title" data-reveal>Un accompagnement<br /><em>en cinq actes</em></h2>
+        </div>
+        <div class="process__body">
+          <ol class="process__steps">
+            <li class="process__step" data-process-step>
+            <span class="process__num">01</span>
+            <div>
+              <h3>Consultation</h3>
+              <p>Un premier échange pour comprendre votre situation, vos objectifs et vos priorités.</p>
+            </div>
+          </li>
+          <li class="process__step" data-process-step>
+            <span class="process__num">02</span>
+            <div>
+              <h3>Analyse</h3>
+              <p>Une étude approfondie de votre dossier et des stratégies possibles, expliquées clairement.</p>
+            </div>
+          </li>
+          <li class="process__step" data-process-step>
+            <span class="process__num">03</span>
+            <div>
+              <h3>Défense</h3>
+              <p>Une action déterminée et transparente, jusqu'à la solution la plus favorable.</p>
+            </div>
+          </li>
+          <li class="process__step" data-process-step>
+            <span class="process__num">04</span>
+            <div>
+              <h3>Négociation</h3>
+              <p>Une recherche de solution amiable avant d'aller plus loin, toujours dans votre intérêt.</p>
+            </div>
+          </li>
+          <li class="process__step" data-process-step>
+            <span class="process__num">05</span>
+            <div>
+              <h3>Suivi</h3>
+              <p>Un suivi rigoureux de votre dossier et de vos droits, jusqu'à la pleine résolution.</p>
+            </div>
+          </li>
+        </ol>
+          <figure class="process__img" data-process-img>
+            <img src="images/avocat.jpeg" alt="Maître Yassine El Mansouri" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq section" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__intro">
+          <p class="eyebrow" data-reveal>Questions fréquentes</p>
+          <h2 class="title" data-reveal>Tout ce qu'il<br /><em>faut savoir</em></h2>
+          <a href="#contact" class="btn btn--ghost" data-reveal>Une autre question ?</a>
+        </div>
+        <div class="faq__list">
+          <div class="faq__item" data-reveal>
+            <button class="faq__q" data-faq>Comment se déroule la première consultation ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><div><p>Un premier échange (en cabinet ou à distance) pour cerner votre situation, vos objectifs et vous expliquer les pistes possibles. Il permet de poser les bases de votre dossier en toute transparence.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <button class="faq__q" data-faq>Combien coûte une consultation ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><div><p>Les honoraires sont toujours annoncés clairement avant toute intervention. Un devis précis et détaillé vous est remis, sans surprise.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <button class="faq__q" data-faq>Le cabinet intervient-il en urgence ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><div><p>Oui. Certaines situations exigent une réaction immédiate (garde à vue, mesures d'urgence). Le cabinet s'organise pour répondre rapidement.</p></div></div>
+          </div>
+          <div class="faq__item" data-reveal>
+            <button class="faq__q" data-faq>Puis-je être accompagné à distance ?<span class="faq__plus">+</span></button>
+            <div class="faq__a"><div><p>Les consultations peuvent se tenir par visioconférence. Un accompagnement sur mesure est proposé selon votre lieu et vos contraintes.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow" data-reveal>Contact</p>
+          <h2 class="title" data-reveal>Prenons<br /><em>rendez-vous</em></h2>
+          <p class="contact__lead" data-reveal>Une question, un dossier, une urgence ? Le cabinet vous répond dans les meilleurs délais.</p>
+
+          <ul class="contact__list" data-reveal>
+            <li>
+              <span class="contact__ico"><span class="material-symbols-outlined icone-contact">location_on</span></span>
+              <div><strong>Adresse</strong><span>12 avenue des Champs-Élysées, 75008 Paris</span></div>
+            </li>
+            <li>
+              <span class="contact__ico"><span class="material-symbols-outlined icone-contact">call</span></span>
+              <div><strong>Téléphone</strong><a href="tel:+330000000000">+33 0 00 00 00 00</a></div>
+            </li>
+            <li>
+              <span class="contact__ico"><span class="material-symbols-outlined icone-contact">mail</span></span>
+              <div><strong>Email</strong><a href="mailto:contact@elmansouri-avocat.fr">contact@elmansouri-avocat.fr</a></div>
+            </li>
+            <li>
+              <span class="contact__ico"><span class="material-symbols-outlined icone-contact">schedule</span></span>
+              <div><strong>Horaires</strong><span>Lun – Ven : 9h00 – 18h00</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="contactForm" data-reveal novalidate>
+          <h3 class="form__title">Demande de rendez-vous</h3>
+          <div class="form__row">
+            <div class="form__field">
+              <label for="name">Nom complet *</label>
+              <input type="text" id="name" name="name" required placeholder="Votre nom" />
+            </div>
+            <div class="form__field">
+              <label for="email">Email *</label>
+              <input type="email" id="email" name="email" required placeholder="vous@exemple.fr" />
+            </div>
+          </div>
+          <div class="form__field">
+            <label for="subject">Domaine concerné *</label>
+            <select id="subject" name="subject" required>
+              <option value="">Sélectionnez un domaine</option>
+              <option>Droit des affaires</option>
+              <option>Droit immobilier</option>
+              <option>Droit de la famille</option>
+              <option>Droit du travail</option>
+              <option>Responsabilité</option>
+              <option>Contentieux pénal</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label for="message">Votre message *</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Décrivez brièvement votre situation..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block">Envoyer la demande</button>
+          <p class="form__status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta">
+        <div>
+          <h2 class="footer__cta-title">Un droit à défendre&nbsp;?</h2>
+          <p class="footer__cta-text">Prenons contact dès aujourd'hui pour étudier votre dossier.</p>
+        </div>
+        <a href="#contact" class="btn btn--gold">Prendre rendez-vous</a>
+      </div>
+
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__monogram">Y</span>
+          <div>
+            <strong>Maître Yassine El Mansouri</strong>
+            <p>Avocat — Conseil &amp; Défense</p>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#apropos">Le cabinet</a></li>
+            <li><a href="#expertises">Expertises</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Coordonnées</h4>
+          <ul>
+            <li>12 avenue des Champs-Élysées</li>
+            <li>75008 Paris, France</li>
+            <li><a href="tel:+330000000000">+33 0 00 00 00 00</a></li>
+            <li><a href="mailto:contact@elmansouri-avocat.fr">contact@elmansouri-avocat.fr</a></li>
+          </ul>
+        </div>
+        <div class="footer__col footer__col--hours">
+          <h4>Horaires</h4>
+          <ul>
+            <li>Lun – Ven : 9h00 – 18h00</li>
+            <li>Urgences : 7j/7</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Maître Yassine El Mansouri. Tous droits réservés.</span>
+        <a href="#accueil" class="back-top">Retour en haut</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/ScrollToPlugin.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
